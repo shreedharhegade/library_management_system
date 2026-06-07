@@ -1,0 +1,17 @@
+Accession,ISBN,Title,Author,Category,Year,IsBorrowed,BorrowerUSN,Rack,Row
+ACC-1001,9780262033848,Introduction to Algorithms,Thomas H. Cormen,Computer Science,2009,0,NONE,1,1
+ACC-1002,9780262033848,Introduction to Algorithms,Thomas H. Cormen,Computer Science,2009,1,4NI24CS012,1,1
+ACC-1003,9780262033848,Introduction to Algorithms,Thomas H. Cormen,Computer Science,2009,0,NONE,1,2
+ACC-1004,9780131103627,The C Programming Language,Brian W. Kernighan,Computer Science,1988,0,NONE,2,1
+ACC-1005,9780131103627,The C Programming Language,Brian W. Kernighan,Computer Science,1988,0,NONE,2,1
+ACC-1006,9780201835953,The Mythical Man-Month,Frederick P. Brooks Jr.,Software Engineering,1995,1,4NI23CS088,3,1
+ACC-1007,9780132350884,Clean Code,Robert C. Martin,Software Engineering,2008,0,NONE,3,2
+ACC-1008,9780132350884,Clean Code,Robert C. Martin,Software Engineering,2008,1,4NI25CS102,3,2
+ACC-1009,9780134685991,Effective Java,Joshua Bloch,Software Engineering,2017,0,NONE,4,1
+ACC-1010,9780134685991,Effective Java,Joshua Bloch,Software Engineering,2017,0,NONE,4,1
+ACC-1011,9780134685991,Effective Java,Joshua Bloch,Software Engineering,2017,1,4NI23CS045,4,2
+ACC-1012,9780131013444,PIC Microcontroller and Embedded Systems,Muhammad Ali Mazidi,Hardware,2007,0,NONE,5,1
+ACC-1013,9780131013444,PIC Microcontroller and Embedded Systems,Muhammad Ali Mazidi,Hardware,2007,0,NONE,5,1
+ACC-1014,9780134092669,Artificial Intelligence: A Modern Approach,Stuart Russell,Artificial Intelligence,2020,1,4NI24CS111,6,1
+ACC-1015,9780134092669,Artificial Intelligence: A Modern Approach,Stuart Russell,Artificial Intelligence,2020,0,NONE,6,1
+ACC-1016,9780134092669,Artificial Intelligence: A Modern Approach,Stuart Russell,Artificial Intelligence,2020,0,NONE,6,2
